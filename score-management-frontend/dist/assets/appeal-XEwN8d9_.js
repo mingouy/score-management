@@ -1,0 +1,1 @@
+import{s as e}from"./index-zJK9F-83.js";function t(a){return e.post("/appeal",a)}function n(){return e.get("/appeal/my")}function l(a){return e.get("/appeal/page",{params:a})}function r(a){return e.put("/appeal/handle",null,{params:a})}export{n as a,t as b,l as g,r as h};

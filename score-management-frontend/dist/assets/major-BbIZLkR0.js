@@ -1,0 +1,1 @@
+import{s as r}from"./index-zJK9F-83.js";function e(a){return r.get("/admin/major/page",{params:a})}function n(a){return r.get("/admin/major/list",{params:a})}function o(a){return r.post("/admin/major",a)}function u(a){return r.put("/admin/major",a)}function i(a){return r.delete("/admin/major/"+a)}export{o as a,n as b,i as d,e as g,u};

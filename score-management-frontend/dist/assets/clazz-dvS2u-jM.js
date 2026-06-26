@@ -1,0 +1,1 @@
+import{s as t}from"./index-zJK9F-83.js";function n(a){return t.get("/admin/clazz/page",{params:a})}function z(a){return t.get("/admin/clazz/list",{params:a})}function r(a){return t.post("/admin/clazz",a)}function u(a){return t.put("/admin/clazz",a)}function i(a){return t.delete("/admin/clazz/"+a)}export{n as a,r as b,i as d,z as g,u};

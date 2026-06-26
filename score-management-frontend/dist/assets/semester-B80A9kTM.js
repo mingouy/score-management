@@ -1,0 +1,1 @@
+import{s as t}from"./index-zJK9F-83.js";function r(e){return t.get("/admin/semester/page",{params:e})}function n(){return t.get("/admin/semester/list")}function m(e){return t.post("/admin/semester",e)}function a(e){return t.put("/admin/semester",e)}function u(e){return t.delete("/admin/semester/"+e)}export{m as a,n as b,u as d,r as g,a as u};

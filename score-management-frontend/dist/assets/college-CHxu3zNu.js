@@ -1,0 +1,1 @@
+import{s as t}from"./index-zJK9F-83.js";function n(e){return t.get("/admin/college/page",{params:e})}function o(){return t.get("/admin/college/list")}function g(e){return t.post("/admin/college",e)}function a(e){return t.put("/admin/college",e)}function r(e){return t.delete("/admin/college/"+e)}export{g as a,o as b,r as d,n as g,a as u};
